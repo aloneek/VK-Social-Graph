@@ -1,0 +1,7 @@
+requests>=2.31
+networkx>=3.3
+matplotlib>=3.9
+python-dotenv>=1.0
+python-louvain>=0.16
+tqdm>=4.66
+fa2>=1.1

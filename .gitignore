@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated outputs
+*.html
+*.gexf
+*.png
+
+# Presentations
+*.pptx
+*.ppt
+
+# Claude context (internal use)
+CLAUDE.md
+.claude/
+
+# macOS
+.DS_Store
